@@ -1,4 +1,4 @@
-## _Windows OS related troubleshoots_.
+## _Windows OS-related troubleshoots_.
 
 ### pycocotools
 To install pycocotools on windows run this ```pip install pycocotools-windows```. If issue still persists visit: [https://github.com/maycuatroi/pycocotools-window](https://github.com/maycuatroi/pycocotools-window)
