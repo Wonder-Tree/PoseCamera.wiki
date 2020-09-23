@@ -14,4 +14,4 @@ install python packages required to run PoseCamera
 ```
 pip install requirements.txt
 ```
-> Windows users' might face some issues regarding installing dependencies. [Read more]() about issues related to Windows OS.
+> Windows users' might face some issues regarding installing dependencies. [Read more](https://github.com/Wonder-Tree/PoseCamera/wiki/Troubleshooting) about issues related to Windows OS.
