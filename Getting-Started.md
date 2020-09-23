@@ -2,7 +2,7 @@ PoseCamera is multi human pose estimation software based on Openpose architectur
 
 ## Prerequisite
 * Python >= 3.6
-* CUDA 10.1 and cudnn [more info]()
+* [CUDA 10.1](https://developer.nvidia.com/cuda-downloads) and [cudnn](https://developer.nvidia.com/cudnn)
 
 ## Installation
 To install PoseCamera clone this repo locally. 
@@ -14,5 +14,4 @@ install python packages required to run PoseCamera
 ```
 pip install requirements.txt
 ```
-> Windows users's might face some issues regarding installing dependencies. [Read more]() about issues related to Windows OS.
-
+> Windows users' might face some issues regarding installing dependencies. [Read more]() about issues related to Windows OS.
