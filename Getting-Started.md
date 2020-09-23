@@ -1,4 +1,4 @@
-PoseCamera is multi human pose estimation software based on Openpose architecture. It's written in pytorch deep learning framework & optimized to run in low end devices.
+PoseCamera is multi human pose estimation software based on Openpose architecture. It's written in PyTorch deep learning framework & optimized to run in low-end devices.
 
 ## Prerequisite
 * Python >= 3.6
